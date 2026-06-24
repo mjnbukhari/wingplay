@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --p1: #0e0020;
+  --p2: #1a0035;
+  --p3: #2d0057;
+  --p4: #5a0fa0;
+  --p5: #8b2be2;
+  --p6: #b562ff;
+  --p7: #d4a0ff;
+  --p8: #f0d9ff;
+  --acc: #ff2d78;
+  --acc-dark: #6b0030;
+  --acc2: #00f5c4;
+  --acc2-dark: #004d40;
+  --acc3: #ffd700;
+  --txt: #f0d9ff;
+  --card: #150028;
+}
+
+html, body {
+  background: var(--p1);
+  color: var(--txt);
+  font-family: 'Press Start 2P', monospace;
+  font-size: 10px;
+  min-height: 100vh;
+}
+
+body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 2px,
+    rgba(0,0,0,0.04) 2px,
+    rgba(0,0,0,0.04) 4px
+  );
+  pointer-events: none;
+  z-index: 9999;
+}
+
+button {
+  cursor: pointer;
+  font-family: 'Press Start 2P', monospace;
+}
+
+textarea, input {
+  font-family: 'VT323', monospace;
+}

@@ -1,0 +1,56 @@
+.textarea {
+  width: 100%;
+  background: var(--p1);
+  border: 3px solid var(--p3);
+  color: var(--txt);
+  font-family: 'VT323', monospace;
+  font-size: 20px;
+  padding: 12px;
+  resize: vertical;
+  min-height: 110px;
+  outline: none;
+  line-height: 1.5;
+  box-shadow: inset 2px 2px 0 var(--p2);
+}
+.textarea:focus { border-color: var(--p5); }
+.textarea::placeholder { color: var(--p4); opacity: 0.8; }
+
+.charHint {
+  font-family: 'VT323', monospace;
+  font-size: 15px;
+  color: var(--p4);
+  text-align: right;
+  margin-top: 4px;
+}
+
+.dryGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 4px;
+}
+
+.dryCard {
+  background: var(--p2);
+  border: 3px solid var(--p3);
+  padding: 16px 14px;
+  text-align: left;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.dryCard:hover { border-color: var(--p5); background: #2d0060; }
+.dryCard.selected { border-color: var(--acc); background: #3a0020; box-shadow: 3px 3px 0 #6b0030; }
+
+.emoji { font-size: 26px; display: block; margin-bottom: 4px; }
+.dryLabel { font-family: 'Press Start 2P', monospace; font-size: 7px; color: var(--acc); letter-spacing: 1px; display: block; }
+.dryName { font-family: 'VT323', monospace; font-size: 18px; color: var(--p7); display: block; }
+
+.check {
+  position: absolute;
+  top: 8px; right: 10px;
+  font-size: 10px;
+  color: var(--acc);
+  font-family: 'Press Start 2P', monospace;
+}

@@ -1,0 +1,24 @@
+.bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 24px;
+  background: var(--p2);
+  border-bottom: 3px solid var(--p3);
+}
+
+.segment { display: flex; align-items: center; }
+
+.dot {
+  width: 12px; height: 12px;
+  background: var(--p3);
+  border: 2px solid var(--p4);
+  flex-shrink: 0;
+}
+.dot.done { background: var(--acc2); border-color: var(--acc2); }
+.dot.active { background: var(--acc); border-color: var(--acc); animation: blink 0.8s steps(1) infinite; }
+
+@keyframes blink { 50% { opacity: 0.4; } }
+
+.line { width: 80px; height: 3px; background: var(--p3); }
+.line.done { background: var(--acc2); }

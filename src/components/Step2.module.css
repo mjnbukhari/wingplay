@@ -1,0 +1,36 @@
+.sectionLabel { font-size: 7px; color: var(--p7); letter-spacing: 1px; margin-bottom: 10px; }
+
+.platGrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 4px; }
+
+.platBtn {
+  background: var(--p2); border: 3px solid var(--p3);
+  padding: 14px 8px; text-align: center;
+  display: flex; flex-direction: column; align-items: center; gap: 8px;
+}
+.platBtn:hover { border-color: var(--p5); }
+.platSelected { border-color: var(--acc2) !important; background: #003d30; box-shadow: 3px 3px 0 #004d40; }
+.platEmoji { font-size: 24px; }
+.platLabel { font-size: 6px; color: var(--p6); letter-spacing: 0.5px; }
+.platSelected .platLabel { color: var(--acc2); }
+
+.typeGrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 4px; }
+
+.typeBtn {
+  background: var(--p2); border: 3px solid var(--p3);
+  padding: 14px 8px; text-align: center;
+  display: flex; flex-direction: column; align-items: center; gap: 8px;
+}
+.typeBtn:hover { border-color: var(--p5); }
+.typeSelected { border-color: var(--acc3) !important; background: #302000; box-shadow: 3px 3px 0 #5a3a00; }
+.typeEmoji { font-size: 22px; }
+.typeLabel { font-size: 6px; color: var(--p6); letter-spacing: 0.5px; }
+.typeSelected .typeLabel { color: var(--acc3); }
+
+.toneRow { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 4px; }
+.toneChip {
+  font-family: 'VT323', monospace; font-size: 17px;
+  padding: 5px 14px; background: var(--p2);
+  border: 2px solid var(--p3); color: var(--p7); letter-spacing: 1px;
+}
+.toneChip:hover { border-color: var(--p5); }
+.toneSelected { border-color: var(--p5) !important; background: #3a006b; color: var(--txt); }
